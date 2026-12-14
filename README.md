@@ -50,3 +50,6 @@ Cada arma tiene un WAV de disparo diferente en `Assets/Audio`. `Caja Jackpot.wav
 ## Publicación Survival 2.0
 
 WebGL independiente: https://tradius123.itch.io/the-cementery-of-the-dead-survival-20 . La publicación original permanece sin cambios. Ventana sur alineada con el muro, abertura de tres metros y NavMesh reconstruido. Verificados el paso de los zombis en las cuatro entradas y la ejecución WebGL en itch.io. Build 2.0 generada sin errores.
+
+Actualización de ambiente: cielo nocturno con nubes y luna gigante, mediante el shader oficial Skybox/Panoramic. Textura en Assets/textures/Cielo nocturno - Luna gigante.png y material editable en Assets/material/Cielo nocturno - Luna gigante.mat. Imagen creada con la herramienta integrada de generación de imágenes por IA para este proyecto. Se conservan la iluminación y la niebla para mantener la visibilidad. No requiere scripts nuevos durante la partida ni cambia el NavMesh.
+
