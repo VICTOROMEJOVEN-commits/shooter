@@ -9,8 +9,8 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#060b0e;col
 </style>
 </head>
 <body>
-<canvas id="game" width="1280" height="720" tabindex="0" aria-label="The Cementery of the Dead"></canvas>
-<div id="launch"><div id="panel"><button id="play">Jugar</button><div id="bar"><div id="fill"></div></div><p id="status">Teclado y mouse · Haz clic en el juego para capturar el cursor y activar el sonido.</p></div></div>
+<canvas id="game" width="1280" height="720" tabindex="0" aria-label="The Cementery of the Dead - Survival 2.0"></canvas>
+<div id="launch"><div id="panel"><h1 style="font-size:26px;margin:0 0 12px;text-shadow:0 2px 5px #000">Survival 2.0</h1><button id="play">Jugar</button><div id="bar"><div id="fill"></div></div><p id="status">Rondas de zombis · Caja misteriosa · Cuatro armas<br>Teclado y mouse · Haz clic en el juego para capturar el cursor y activar el sonido.</p></div></div>
 <div id="notice" role="alert"></div>
 <script>
 const canvas=document.getElementById('game'), launch=document.getElementById('launch'), play=document.getElementById('play'), status=document.getElementById('status'), bar=document.getElementById('bar'), fill=document.getElementById('fill');
@@ -19,3 +19,4 @@ play.addEventListener('click',()=>{play.disabled=true;play.style.display='none';
 </script>
 </body>
 </html>
+

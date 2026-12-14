@@ -34,7 +34,7 @@ Quaternius y Gonzalo Furnier aportan las animaciones de golpe, salto y reacción
 
 El controlador y los modelos modulares originales provienen del paquete oficial Unity Starter Assets de Unity Asset Store. El arma Osario y sus adornos, los materiales del cementerio, la música y los sonidos del prototipo anterior se desarrollaron con asistencia de IA. Las tres armas importadas reutilizan esos adornos óseos; no se atribuye Osario a Kenney ni a Mixamo.
 
-El GDD es un documento separado. La build publicada anteriormente en itch.io y los ZIP anteriores todavía corresponden a la versión previa, hasta que se genere una nueva build de forma explícita.
+El GDD es un documento separado. Los ZIP anteriores se conservan; la nueva publicación WebGL se detalla al final.
 
 ## Diferencias entre armas
 
@@ -46,3 +46,7 @@ El GDD es un documento separado. La build publicada anteriormente en itch.io y l
 | Juicio | Rifle pesado, lento, zoom y gran retroceso | 190 | 5 | 2,7 s |
 
 Cada arma tiene un WAV de disparo diferente en `Assets/Audio`. `Caja Jackpot.wav` sustituye el sonido de la caja: rodillos durante tres segundos y acorde al revelar el premio. Estos cinco efectos son sonidos originales sintetizados para el prototipo con asistencia de IA; no son grabaciones ni audio de Call of Duty. `EnemyDeath.wav` se conserva para la muerte de los enemigos y ya no se usa en la caja. Se reutilizan los modelos Kenney y las piezas óseas existentes, con proporciones distintas para que sus siluetas se diferencien.
+
+## Publicación Survival 2.0
+
+WebGL independiente: https://tradius123.itch.io/the-cementery-of-the-dead-survival-20 . La publicación original permanece sin cambios. Ventana sur alineada con el muro, abertura de tres metros y NavMesh reconstruido. Verificados el paso de los zombis en las cuatro entradas y la ejecución WebGL en itch.io. Build 2.0 generada sin errores.
